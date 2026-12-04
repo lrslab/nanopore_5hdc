@@ -1,0 +1,24 @@
+{
+  "threshold": 0.995,
+  "release_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "refit_sha256": "4daaccc55e73fa244008221b671409de4db85c5f991cb53c57aec436ac07e812",
+  "equal_state_tensors": 1,
+  "total_state_tensors": 57,
+  "positive_C": 75270,
+  "sampled_negative_C": 632955,
+  "call_disagreements": 3566,
+  "scores": {
+    "release": {
+      "positive_called": 71047,
+      "positive_recall": 0.9438953102165537,
+      "sampled_negative_called": 283,
+      "weighted_negative_FPR": 0.0003996223575426814
+    },
+    "refit": {
+      "positive_called": 69017,
+      "positive_recall": 0.9169257340241797,
+      "sampled_negative_called": 203,
+      "weighted_negative_FPR": 0.00023674753028791142
+    }
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "use": "fit",
+    "path": "fit/signals.npy",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/signals.npy",
+    "bytes": 6018324608
+  },
+  {
+    "use": "fit",
+    "path": "fit/seq_codes.npy",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/seq_codes.npy",
+    "bytes": 2256871808
+  },
+  {
+    "use": "fit",
+    "path": "fit/auxiliary.npy",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/auxiliary.npy",
+    "bytes": 2006108288
+  },
+  {
+    "use": "fit",
+    "path": "fit/focus.npy",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/focus.npy",
+    "bytes": 31345568
+  },
+  {
+    "use": "fit",
+    "path": "fit/feature_validation.json",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/feature_validation.json",
+    "bytes": 777
+  },
+  {
+    "use": "fit",
+    "path": "fit/sites.parquet",
+    "study_path": "single_C_model_validation_20261110/results/sites.parquet",
+    "bytes": 46394571
+  },
+  {
+    "use": "folds",
+    "path": "folds/roles_2026111002_0.parquet",
+    "study_path": "single_C_model_validation_20261110/results/roles_2026111002_0.parquet",
+    "bytes": 2245951
+  },
+  {
+    "use": "folds",
+    "path": "folds/roles_2026111002_1.parquet",
+    "study_path": "single_C_model_validation_20261110/results/roles_2026111002_1.parquet",
+    "bytes": 2245538
+  },
+  {
+    "use": "folds",
+    "path": "folds/roles_2026111002_2.parquet",
+    "study_path": "single_C_model_validation_20261110/results/roles_2026111002_2.parquet",
+    "bytes": 2245650
+  },
+  {
+    "use": "folds",
+    "path": "folds/roles_2026111002_3.parquet",
+    "study_path": "single_C_model_validation_20261110/results/roles_2026111002_3.parquet",
+    "bytes": 2245938
+  },
+  {
+    "use": "folds",
+    "path": "folds/roles_2026111002_4.parquet",
+    "study_path": "single_C_model_validation_20261110/results/roles_2026111002_4.parquet",
+    "bytes": 2245669
+  },
+  {
+    "use": "estimate",
+    "path": "estimate/exact_context.npy",
+    "study_path": "single_C_model_validation_20261110/results/exact_context.npy",
+    "bytes": 35263748
+  },
+  {
+    "use": "estimate",
+    "path": "estimate/read_metadata.parquet",
+    "study_path": "single_C_model_validation_20261110/results/read_metadata.parquet",
+    "bytes": 17945784
+  },
+  {
+    "use": "evaluate",
+    "path": "evaluate/calibration.parquet",
+    "study_path": "single_C_current_augmentation_20261110/results/final_calibration/labeled_C_scores.parquet",
+    "bytes": 37545302
+  },
+  {
+    "use": "evaluate",
+    "path": "evaluate/test.parquet",
+    "study_path": "single_C_current_augmentation_20261110/results/final_test/labeled_C_scores.parquet",
+    "bytes": 90862754
+  },
+  {
+    "use": "raw-index",
+    "path": "raw-index/selected_sites.parquet",
+    "study_path": "joint95_plasmid_genome_signal_5fold_v2_20261109/results/selected_sites.parquet",
+    "bytes": 47158442
+  }
+]

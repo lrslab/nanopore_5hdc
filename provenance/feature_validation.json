@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "total_C": 3918180,
+  "old_C": 212465,
+  "genome_reads": 95265,
+  "genome_C": 3705715,
+  "fast_vs_original_max_delta": 0.0,
+  "positive_teacher_threshold_rechecked_in_modbam": true,
+  "negative95_C": 0,
+  "Q_as_input": false,
+  "Dorado_probability_as_input": false,
+  "arrays": {
+    "signals.npy": {
+      "shape": [
+        3918180,
+        384
+      ],
+      "dtype": "float32"
+    },
+    "seq_codes.npy": {
+      "shape": [
+        3918180,
+        9,
+        64
+      ],
+      "dtype": "uint8"
+    },
+    "auxiliary.npy": {
+      "shape": [
+        3918180,
+        2,
+        64
+      ],
+      "dtype": "float32"
+    },
+    "focus.npy": {
+      "shape": [
+        3918180
+      ],
+      "dtype": "int64"
+    }
+  },
+  "seconds": 132.44463992118835
+}

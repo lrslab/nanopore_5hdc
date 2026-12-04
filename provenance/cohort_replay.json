@@ -1,0 +1,11 @@
+{
+  "barcode": 95,
+  "partition": "test",
+  "dna": "plasmid",
+  "input_reads": 319,
+  "scored_sites": 177521,
+  "model_calls": 12142,
+  "matching_called_site_identities": 12142,
+  "max_absolute_score_error": 1.6093254089355469e-06,
+  "call_mismatches": 0
+}

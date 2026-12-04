@@ -1,0 +1,12 @@
+name: nanopore_5hdc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - r-base=4.5.3
+  - r-ggplot2=4.0.3
+  - r-ragg=1.5.2
+  - pip:
+      - numpy==1.26.4
+      - polars==1.44.2

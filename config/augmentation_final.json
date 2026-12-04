@@ -1,0 +1,66 @@
+{
+  "fold": "final",
+  "negative_C": 2276297,
+  "negative_reads": 68030,
+  "identity_read_probability": 0.5,
+  "log_scale_halfwidth": 0.029558802241544425,
+  "scale_low": 0.970873786407767,
+  "scale_high": 1.03,
+  "offset_halfwidth": 0.02416223545324252,
+  "robust_current_SD": 0.4832447090648504,
+  "observed_log_scale_max": 0.18778736951100655,
+  "observed_offset_max": 0.02892359996970246,
+  "supported_pairs": [
+    {
+      "source": "NC_012971.2",
+      "run1": "38661e39-f98b-4866-80d3-60af25fbdae4",
+      "run2": "bed06e99-82eb-488c-9163-f4f1147f55a8",
+      "paired_contexts": 47742,
+      "slope": 0.8985661601762522,
+      "offset": -0.001617938347238212,
+      "median_absolute_fit_residual": 0.08510395751392191,
+      "iterations": 10
+    },
+    {
+      "source": "pET28a-dCTPase-hydroxylase",
+      "run1": "38661e39-f98b-4866-80d3-60af25fbdae4",
+      "run2": "bed06e99-82eb-488c-9163-f4f1147f55a8",
+      "paired_contexts": 751,
+      "slope": 0.8720954092822282,
+      "offset": 0.01887862749042175,
+      "median_absolute_fit_residual": 0.10544138546659916,
+      "iterations": 11
+    },
+    {
+      "source": "pET28a-dCTPase-hydroxylase",
+      "run1": "38661e39-f98b-4866-80d3-60af25fbdae4",
+      "run2": "e9117b2d-5205-4f22-a5f4-c9e9dea7ae98",
+      "paired_contexts": 959,
+      "slope": 0.8287909147159445,
+      "offset": 0.02892359996970246,
+      "median_absolute_fit_residual": 0.09873264877491886,
+      "iterations": 9
+    },
+    {
+      "source": "pET28a-dCTPase-hydroxylase",
+      "run1": "bed06e99-82eb-488c-9163-f4f1147f55a8",
+      "run2": "e9117b2d-5205-4f22-a5f4-c9e9dea7ae98",
+      "paired_contexts": 1818,
+      "slope": 0.8635526379238301,
+      "offset": 0.008040368827449426,
+      "median_absolute_fit_residual": 0.09282739292240652,
+      "iterations": 9
+    }
+  ],
+  "insufficient_support_pairs": [
+    {
+      "source": "pET21b-TK",
+      "run1": "bed06e99-82eb-488c-9163-f4f1147f55a8",
+      "run2": "e9117b2d-5205-4f22-a5f4-c9e9dea7ae98",
+      "paired_contexts": 33
+    }
+  ],
+  "calibration_or_test_used": false,
+  "positive_data_used": false,
+  "estimate_only_support_thresholds_not_training_filters": true
+}

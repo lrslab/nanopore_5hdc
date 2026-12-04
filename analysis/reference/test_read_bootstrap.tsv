@@ -1,0 +1,5 @@
+DNA	recall_lo	recall_hi	precision_lo	precision_hi	replicates	unit
+Overall	0.9379981341713359	0.9488673666223985	0.9107239387207082	0.9536051099962253	1000	whole-read stratified bootstrap; technical uncertainty
+Genome	0.9374315411877348	0.9489060746692267	0.9046880395158658	0.9520550996841493	1000	whole-read stratified bootstrap; technical uncertainty
+pET28a	0.924448849301695	0.9709641504062736	0.9825162411217746	0.9944368295638488	1000	whole-read stratified bootstrap; technical uncertainty
+TK	0.9173158285267895	0.9613034101661905	0.9562104209349972	0.9950353335486998	1000	whole-read stratified bootstrap; technical uncertainty

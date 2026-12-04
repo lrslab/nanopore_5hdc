@@ -1,0 +1,31 @@
+// Regenerate from the repository root with
+// dot -Tsvg docs/figures/training-flow.dot -o docs/figures/training-flow.svg
+digraph Training {
+    graph [bgcolor="white", pad="0.14", nodesep="0.40", ranksep="0.42", splines=polyline];
+    node [shape=box, style="rounded,filled", fontname="Arial", fontsize=16,
+          fontcolor="#193d42", color="#72a2a4", fillcolor="#eff7f7",
+          penwidth=1.2, width=2.35, margin="0.16,0.12"];
+    edge [color="#557579", arrowsize=0.78, penwidth=1.4];
+
+    split [label=<<B>Group sites by parent read</B>>];
+    { rank=same;
+        fit [label=<<B>Fit reads</B><BR/><FONT POINT-SIZE="14">about 72%</FONT>>];
+        calibration [label=<<B>Calibration reads</B><BR/><FONT POINT-SIZE="14">about 8%</FONT>>];
+        test [label=<<B>Test reads</B><BR/><FONT POINT-SIZE="14">about 20%</FONT>>];
+    }
+    { rank=same;
+        node [fillcolor="white"];
+        weights [label=<<B>Fit the weights</B><BR/><FONT POINT-SIZE="14">94 epochs</FONT>>];
+        cutoff [label=<<B>Choose the cutoff</B><BR/><FONT POINT-SIZE="14">on calibration positives</FONT>>];
+        evaluate [label=<<B>Evaluate site calls</B><BR/><FONT POINT-SIZE="14">on test reads</FONT>>,
+                  color="#176369", fillcolor="#176369", fontcolor="white"];
+    }
+
+    split -> {fit calibration test};
+    fit:s -> weights:n;
+    calibration:s -> cutoff:n;
+    test:s -> evaluate:n;
+    fit -> calibration -> test [style=invis];
+    weights:e -> cutoff:w [constraint=false];
+    cutoff:e -> evaluate:w [constraint=false];
+}

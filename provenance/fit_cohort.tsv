@@ -1,0 +1,9 @@
+role	barcode	source_contig	label	C	reads
+train	15	pET28a-dCTPase-hydroxylase	0	82757	677
+train	95	pET28a-dCTPase-hydroxylase	1	7286	62
+train	95	pET21b-TK	1	3784	48
+train	16	pET21b-TK	0	22810	186
+train	92	NC_012971.2	0	2135929	66865
+train	92	pET28a-dCTPase-hydroxylase	0	29336	250
+train	95	NC_012971.2	1	270424	1723
+train	92	pET21b-TK	0	5465	52

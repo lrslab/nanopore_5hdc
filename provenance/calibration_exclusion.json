@@ -1,0 +1,20 @@
+{
+  "excluded_read_id": "25b3cd78-c4fc-4073-a780-f05b0d421683",
+  "barcode": 92,
+  "source_contig": "pET28a-dCTPase-hydroxylase",
+  "reason": "user-directed exclusion after reviewing error concentration and uncertain control sample identity",
+  "data_dependent_posthoc_exclusion": true,
+  "exclusion_is_not_proof_of_wrong_sample": true,
+  "fit_rows_removed": 0,
+  "calibration_stored_rows_removed": 128,
+  "calibration_complete_C_removed": 734,
+  "test_rows_removed": 0,
+  "model_retrained": false,
+  "training_pool_identical": true,
+  "raw_BAM_POD5_preserved": true,
+  "model_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "threshold": 0.995,
+  "scope": "only named read; other92plasmid reads retained in this variant",
+  "previous_whole92plasmid_exclusion_proposal": "superseded for this single-read variant",
+  "reporting": "original and post-exclusion calibration statistics retained side by side; test and94/95predictions unchanged"
+}

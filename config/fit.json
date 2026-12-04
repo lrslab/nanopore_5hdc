@@ -1,0 +1,13 @@
+{
+  "initialization_seed": 2026111010,
+  "split_seed": 2026111002,
+  "selected_epoch": 94,
+  "parameter_count": 801618,
+  "fold_selected_epochs": [
+    79,
+    57,
+    94,
+    94,
+    109
+  ]
+}

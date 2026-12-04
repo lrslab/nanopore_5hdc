@@ -1,0 +1,8 @@
+{
+  "model_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "threshold": 0.995,
+  "selected_by": "user after inspecting calibration and test threshold sensitivity",
+  "retrained": false,
+  "raw_signal_rescored": false,
+  "previous_profiles_preserved": true
+}

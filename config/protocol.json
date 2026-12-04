@@ -1,0 +1,60 @@
+{
+  "version": "single_model_current_affine_augmentation_20261110",
+  "objective": "paired comparison with existing fivefoldA baseline: training-only read-consistent current affine augmentation",
+  "positive": "unchanged95 candidate reads>=50C and>=25pct teacher>=0.8; only individual teacher>=0.8 C positive",
+  "negative": "92genome and92/15/16 plasmids; existing motif policy retained",
+  "unlabeled95": "prediction only, never negative",
+  "excluded_training": [
+    93,
+    94,
+    96
+  ],
+  "features": "unchanged384 current samples, move-aligned9mer, dwell/phase; no Q or teacher score input",
+  "Q_filter": false,
+  "MAPQ_filter": false,
+  "group_unit": "parent UUID if BAM pi tag exists; otherwise raw read UUID",
+  "outer_test_seed": 2026111001,
+  "outer_test": "same historical20pct test retained for regression comparison; already examined in baseline, not a fresh independent test",
+  "calibration": "10pct of remaining80pct (about8pct total), excluded from all development training and CV; final threshold uses complete eligible negative C",
+  "fit": "remaining about72pct total",
+  "cv_split_seeds": [
+    2026111002
+  ],
+  "cv": "5fold within fit pool, with independent inner10pct read calibration/early-stop subset within each fold training portion",
+  "init_seeds": [
+    2026111010
+  ],
+  "init_comparison": "same initialization seed as baseline; no seed search",
+  "ablation_comparison": "baseline versus one fixed augmentation rule only",
+  "ablation_limit": "no_aux removes explicit dwell/phase channels; duration information remains in raw waveform and time-expanded sequence, so it is not complete removal of timing",
+  "final_architecture": "full CNN+Transformer retained; ablations diagnostic, not selected for deployment",
+  "final_seed": 2026111010,
+  "final_epochs": "rounded median of selected epochs from full model splitA five folds; final checkpoint is last epoch, no final-test selection",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.001,
+  "batch_size": 256,
+  "steps_per_epoch": 256,
+  "epochs_max": 120,
+  "epochs_min": 30,
+  "early_stopping_patience": 20,
+  "sampling": "equal DNA family/class; uniform negatives initially, half own-training hard negatives after5epochs",
+  "threshold_target_precision": 0.95,
+  "model_selection": "CV checkpoint selected by inner population-weighted recall at precision95; tie weighted AP; final checkpoint training length from CV only",
+  "final_prediction_rule": "one final model, one threshold, identically applied to calibration,test,94; no ensemble, read routing, or test-dependent cutoff",
+  "seed_policy": "test split and final seed frozen; alternative CV partition and initialization are sensitivity analyses and never replace a worse result",
+  "suspect_reads": "audit only; retained in all metrics and splits",
+  "batch_checks": "none added; pooled training unchanged, no run balancing",
+  "augmentation": {
+    "identity_read_probability": 0.5,
+    "distribution": "symmetric independent uniform log-scale and offset, resampled once per read per epoch with a separate RNG",
+    "estimator": "training negative first6normalized current samples at focus; same DNA and9mer context medians between control source runs; robust affine regression",
+    "minimum_reads_per_context_per_group": 5,
+    "minimum_paired_contexts": 200,
+    "scale_cap": 1.03,
+    "offset_cap_fraction_of_robust_current_SD": 0.05,
+    "amplitude": "maximum supported absolute log-slope/intercept, capped as specified; no validation or test input",
+    "unchanged": "sequence,dwell,phase,focus,labels; validation/calibration/prediction not augmented",
+    "augmentation_seed_offset": 1000003
+  },
+  "selection": "original checkpoint/early-stop/calibration rules retained; report all five paired folds; no change based on old final-test result"
+}

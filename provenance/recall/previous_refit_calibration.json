@@ -1,0 +1,156 @@
+{
+  "partition": "calibration",
+  "threshold": 0.995,
+  "release_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "refit_sha256": "4daaccc55e73fa244008221b671409de4db85c5f991cb53c57aec436ac07e812",
+  "equal_state_tensors": 1,
+  "total_state_tensors": 57,
+  "positive_C": 30176,
+  "sampled_negative_C": 253322,
+  "weighted_negative_C": 5617902.0,
+  "call_disagreements": 1451,
+  "raw_paired_recall": {
+    "positive_parents": 207,
+    "recovered_vs_reference": 301,
+    "lost_vs_reference": 1064,
+    "difference": -0.025284994697773063,
+    "parent_bootstrap_95": [
+      -0.029294859541290776,
+      -0.021492695831824764
+    ],
+    "resamples": 2000,
+    "seed": 20261120
+  },
+  "refit_threshold": 0.9835605621337891,
+  "calibrated_paired_recall": {
+    "positive_parents": 207,
+    "recovered_vs_reference": 517,
+    "lost_vs_reference": 517,
+    "difference": 0.0,
+    "parent_bootstrap_95": [
+      -0.003622709320265974,
+      0.004600178273214145
+    ],
+    "resamples": 2000,
+    "seed": 20261120
+  },
+  "calibrated_call_disagreements": 1119,
+  "scores": {
+    "release": {
+      "positive_called": 27870,
+      "positive_recall": 0.9235816542948038,
+      "sampled_negative_called": 326,
+      "weighted_negative_FPR": 0.0008013653829312081,
+      "estimated_population_FP": 4501.9921875,
+      "estimated_precision": 0.8609294058448963
+    },
+    "refit": {
+      "positive_called": 27107,
+      "positive_recall": 0.8982966595970308,
+      "sampled_negative_called": 258,
+      "weighted_negative_FPR": 0.0006033432832220996,
+      "estimated_population_FP": 3389.5234375,
+      "estimated_precision": 0.8888554151280051
+    },
+    "refit_calibrated": {
+      "positive_called": 27870,
+      "positive_recall": 0.9235816542948038,
+      "sampled_negative_called": 297,
+      "weighted_negative_FPR": 0.0007317553220935502,
+      "estimated_population_FP": 4110.9296875,
+      "estimated_precision": 0.8714568423222921
+    }
+  },
+  "by_source": {
+    "NC_012971.2": {
+      "positive_C": 28277,
+      "sampled_negative_C": 237358,
+      "scores": {
+        "release": {
+          "positive_called": 26045,
+          "positive_recall": 0.9210665912225484,
+          "sampled_negative_called": 206,
+          "weighted_negative_FPR": 0.0006902258094100214,
+          "estimated_population_FP": 3808.21875,
+          "estimated_precision": 0.872435237825067
+        },
+        "refit": {
+          "positive_called": 25320,
+          "positive_recall": 0.8954273791420589,
+          "sampled_negative_called": 148,
+          "weighted_negative_FPR": 0.0004993054186138568,
+          "estimated_population_FP": 2754.84375,
+          "estimated_precision": 0.9018750104352763
+        },
+        "refit_calibrated": {
+          "positive_called": 26054,
+          "positive_recall": 0.921384871096651,
+          "sampled_negative_called": 180,
+          "weighted_negative_FPR": 0.0006225359556540891,
+          "estimated_population_FP": 3434.75,
+          "estimated_precision": 0.8835233775592387
+        }
+      }
+    },
+    "pET21b-TK": {
+      "positive_C": 837,
+      "sampled_negative_C": 3111,
+      "scores": {
+        "release": {
+          "positive_called": 803,
+          "positive_recall": 0.959378733572282,
+          "sampled_negative_called": 1,
+          "weighted_negative_FPR": 0.0006073136289916672,
+          "estimated_population_FP": 10.859375,
+          "estimated_precision": 0.9866569393514697
+        },
+        "refit": {
+          "positive_called": 796,
+          "positive_recall": 0.951015531660693,
+          "sampled_negative_called": 0,
+          "weighted_negative_FPR": 0.0,
+          "estimated_population_FP": 0.0,
+          "estimated_precision": 1.0
+        },
+        "refit_calibrated": {
+          "positive_called": 805,
+          "positive_recall": 0.961768219832736,
+          "sampled_negative_called": 0,
+          "weighted_negative_FPR": 0.0,
+          "estimated_population_FP": 0.0,
+          "estimated_precision": 1.0
+        }
+      }
+    },
+    "pET28a-dCTPase-hydroxylase": {
+      "positive_C": 1062,
+      "sampled_negative_C": 12853,
+      "scores": {
+        "release": {
+          "positive_called": 1022,
+          "positive_recall": 0.9623352165725048,
+          "sampled_negative_called": 119,
+          "weighted_negative_FPR": 0.008260824039240828,
+          "estimated_population_FP": 682.9140625,
+          "estimated_precision": 0.5994437036324228
+        },
+        "refit": {
+          "positive_called": 991,
+          "positive_recall": 0.9331450094161958,
+          "sampled_negative_called": 110,
+          "weighted_negative_FPR": 0.007677360165237271,
+          "estimated_population_FP": 634.6796875,
+          "estimated_precision": 0.6095911806119556
+        },
+        "refit_calibrated": {
+          "positive_called": 1011,
+          "positive_recall": 0.9519774011299436,
+          "sampled_negative_called": 117,
+          "weighted_negative_FPR": 0.008179362124859379,
+          "estimated_population_FP": 676.1796875,
+          "estimated_precision": 0.5992248528655902
+        }
+      }
+    }
+  }
+}

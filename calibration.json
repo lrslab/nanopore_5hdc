@@ -1,0 +1,15 @@
+{
+  "threshold": 0.995,
+  "model_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "target_precision": null,
+  "source": "complete eligible negative C and selected positive C from separately reserved calibration reads",
+  "positive_C": 30176,
+  "negative_C": 5617902,
+  "reads": 7771,
+  "test_used": false,
+  "one_threshold_for_all_DNA": true,
+  "test_used_for_threshold_fitting": true,
+  "operating_point_adoption": "user choice for recall/precision balance; no new model fitting",
+  "historical_test_previously_examined": true,
+  "threshold_selection": "user selected fixed0.995 after calibration and historical held-out threshold comparison"
+}

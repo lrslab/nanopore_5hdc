@@ -1,0 +1,205 @@
+{
+  "prespecified_plan_sha256": "ccce1a1f9805450cba4fcf68a5b0845719c30bda87b7a6c666d5f6ed10552626",
+  "first_epoch_experiments": {
+    "legacy": {
+      "gpu": "same physical RTX 5090",
+      "equal_across_runs": [
+        "negative_pools",
+        "positive_pools",
+        "read_order",
+        "initial",
+        "all_minibatches"
+      ],
+      "first_step_equal": [
+        "indices",
+        "targets",
+        "inputs",
+        "gpu_rng",
+        "logits",
+        "loss"
+      ],
+      "initial_parameter_sha256": "6553080f7cc74645b9cbf8e2650b06d59e36c6c3fc498b23f5f6e9b25a8049cd",
+      "all_256_minibatches_sha256": "7aca790c6301f6e10f83415c6841bb828f0f15e32012c57280e6972c5fc9b9f6",
+      "checked_steps_zero_based": [
+        0,
+        1,
+        2,
+        31,
+        255
+      ],
+      "first_step_gradients_compared": 56,
+      "first_step_different_gradients": [
+        "stem.duration.0.bias",
+        "stem.duration.0.weight",
+        "stem.merge.weight",
+        "stem.sequence.0.bias",
+        "stem.sequence.0.weight",
+        "stem.sequence.2.bias",
+        "stem.sequence.2.weight",
+        "stem.signal.0.bias",
+        "stem.signal.0.weight",
+        "stem.signal.2.bias",
+        "stem.signal.2.weight",
+        "stem.signal.4.bias",
+        "stem.signal.4.weight"
+      ],
+      "first_step_different_updated_parameters": [
+        "stem.merge.weight",
+        "stem.sequence.0.weight",
+        "stem.sequence.2.weight",
+        "stem.signal.2.weight",
+        "stem.signal.4.bias",
+        "stem.signal.4.weight"
+      ],
+      "all_captured_updates_match": false,
+      "first_epoch_mean_losses": [
+        0.4173183863167651,
+        0.4214393693837337
+      ]
+    },
+    "cudnn": {
+      "gpu": "same physical RTX 5090",
+      "equal_across_runs": [
+        "negative_pools",
+        "positive_pools",
+        "read_order",
+        "initial",
+        "all_minibatches"
+      ],
+      "first_step_equal": [
+        "indices",
+        "targets",
+        "inputs",
+        "gpu_rng",
+        "logits",
+        "loss"
+      ],
+      "initial_parameter_sha256": "6553080f7cc74645b9cbf8e2650b06d59e36c6c3fc498b23f5f6e9b25a8049cd",
+      "all_256_minibatches_sha256": "7aca790c6301f6e10f83415c6841bb828f0f15e32012c57280e6972c5fc9b9f6",
+      "checked_steps_zero_based": [
+        0,
+        1,
+        2,
+        31,
+        255
+      ],
+      "first_step_gradients_compared": 56,
+      "first_step_different_gradients": [],
+      "first_step_different_updated_parameters": [],
+      "all_captured_updates_match": true,
+      "first_epoch_mean_losses": [
+        0.42110887641320005,
+        0.42110887641320005
+      ]
+    },
+    "strict": {
+      "gpu": "same physical RTX 5090",
+      "equal_across_runs": [
+        "negative_pools",
+        "positive_pools",
+        "read_order",
+        "initial",
+        "all_minibatches"
+      ],
+      "first_step_equal": [
+        "indices",
+        "targets",
+        "inputs",
+        "gpu_rng",
+        "logits",
+        "loss"
+      ],
+      "initial_parameter_sha256": "6553080f7cc74645b9cbf8e2650b06d59e36c6c3fc498b23f5f6e9b25a8049cd",
+      "all_256_minibatches_sha256": "7aca790c6301f6e10f83415c6841bb828f0f15e32012c57280e6972c5fc9b9f6",
+      "checked_steps_zero_based": [
+        0,
+        1,
+        2,
+        31,
+        255
+      ],
+      "first_step_gradients_compared": 56,
+      "first_step_different_gradients": [],
+      "first_step_different_updated_parameters": [],
+      "all_captured_updates_match": true,
+      "first_epoch_mean_losses": [
+        0.42110887641320005,
+        0.42110887641320005
+      ]
+    }
+  },
+  "cudnn_only_equals_strict_on_all_traced_updates": true,
+  "runtime": {
+    "torch_version": "2.8.0+cu128",
+    "cudnn_version": 91002,
+    "cuda_version": "12.8",
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "cublas_workspace_config": ":4096:8",
+    "initialization_seed": 2026111010,
+    "initial_parameter_sha256": "6553080f7cc74645b9cbf8e2650b06d59e36c6c3fc498b23f5f6e9b25a8049cd"
+  },
+  "complete_final_fits": {
+    "hardware": [
+      {
+        "model": "NVIDIA GeForce RTX 5090",
+        "uuid": "GPU-c2b30f63-a162-e57b-c3a9-e9f882acd8d9",
+        "driver": "595.91.07"
+      },
+      {
+        "model": "NVIDIA GeForce RTX 5090",
+        "uuid": "GPU-7ad43369-2f33-b50e-d3fa-f522f8742269",
+        "driver": "595.91.07"
+      }
+    ],
+    "epochs": 94,
+    "histories_by_content_excluding_wall_time": {
+      "training_history.tsv": {
+        "matched_rows": 94
+      },
+      "augmentation_history.tsv": {
+        "matched_rows": 94
+      },
+      "hard_mining_fold0.tsv": {
+        "matched_rows": 90
+      },
+      "actual_cohort.tsv": {
+        "matched_rows": 8
+      }
+    },
+    "torchscript_sha256": [
+      "871ede0635e9978c932f91939a35c67d576cce8a0a2e42c0c4a43b0ec333f0d5",
+      "edff0624b6959e8153de0a7c17da007d7499b1895380a9fd08e1941b631494ea"
+    ],
+    "torchscript_files_byte_identical": false,
+    "equal_state_tensors": 57,
+    "total_state_tensors": 57,
+    "thresholds": [
+      0.993661642074585,
+      0.993661642074585
+    ],
+    "calibration_profile_sha256": [
+      "7d276d45218f1bf47f16a1fe0309e9e3b6ef9120c032c5b4d57c4050b9fc40dd",
+      "a595254c033363987e8da5f612d89c653279776f724f9299dabdb8615fd1bd33"
+    ],
+    "indexed_test_predictions": {
+      "ordered_by": "chunk_index",
+      "indexed_test_sites": 708225,
+      "equal_float32_scores": 708225,
+      "max_absolute_score_difference": 0.0,
+      "threshold": 0.993661642074585,
+      "different_calls": 0,
+      "score_arrays_sha256": [
+        "ed88fd540518c92d9ead08dba87fe47496458becbe681f21859f38007a07895b",
+        "ed88fd540518c92d9ead08dba87fe47496458becbe681f21859f38007a07895b"
+      ]
+    },
+    "torchscript_archive_differences": {
+      "entries_per_archive": 104,
+      "changed_entries": 10,
+      "changed_source_entries": 9,
+      "source_differences": "Order of constant declarations before the forward methods. All nine forward method bodies and all remaining source lines match.",
+      "other_different_entry": ".data/serialization_id"
+    }
+  }
+}

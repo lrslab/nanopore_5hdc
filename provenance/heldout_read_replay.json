@@ -1,0 +1,44 @@
+{
+  "threshold": 0.995,
+  "device": "cpu",
+  "reads": [
+    {
+      "read_id": "083ae6c9-6976-4a12-8435-ca4443b7904e",
+      "sites": 614,
+      "called": 603,
+      "max_absolute_error": 6.556510925292969e-07,
+      "call_mismatches": 0
+    },
+    {
+      "read_id": "093e9265-94b3-4422-a1d4-a605c657b0f0",
+      "sites": 119,
+      "called": 109,
+      "max_absolute_error": 1.043081283569336e-06,
+      "call_mismatches": 0
+    },
+    {
+      "read_id": "10375e23-2f8c-4c1f-9594-fc9a10a197fc",
+      "sites": 109,
+      "called": 106,
+      "max_absolute_error": 2.384185791015625e-07,
+      "call_mismatches": 0
+    },
+    {
+      "read_id": "8ea46fc3-6ca7-4ece-bae3-2dfa30751faa",
+      "sites": 402,
+      "called": 0,
+      "max_absolute_error": 3.259629011154175e-09,
+      "call_mismatches": 0
+    },
+    {
+      "read_id": "dc76dd48-8ad9-4ba0-a572-1acf64dd5e44",
+      "sites": 55,
+      "called": 0,
+      "max_absolute_error": 5.311449058353901e-10,
+      "call_mismatches": 0
+    }
+  ],
+  "total_sites": 1299,
+  "max_absolute_error": 1.043081283569336e-06,
+  "call_mismatches": 0
+}

@@ -1,0 +1,47 @@
+{
+  "partition": "test",
+  "model_sha256": "871ede0635e9978c932f91939a35c67d576cce8a0a2e42c0c4a43b0ec333f0d5",
+  "labeled_positive_C": 75270,
+  "positive_reads": 512,
+  "keys": [
+    "read_id",
+    "query_C_pos0",
+    "source_contig",
+    "reference_pos0",
+    "strand"
+  ],
+  "max_absolute_score_difference_array_vs_raw": 8.940696716308594e-07,
+  "operating_points": {
+    "refit_raw_0995": {
+      "threshold": 0.995,
+      "raw_signal_true_positives": 70782,
+      "raw_signal_recall": 0.9403746512554803,
+      "array_true_positives": 70782,
+      "individual_call_differences": 0
+    },
+    "refit_calibrated": {
+      "threshold": 0.993661642074585,
+      "raw_signal_true_positives": 71095,
+      "raw_signal_recall": 0.944533014481201,
+      "array_true_positives": 71095,
+      "individual_call_differences": 0
+    }
+  },
+  "calibrated_by_source": [
+    {
+      "source_contig": "NC_012971.2",
+      "positive_C": 71676,
+      "true_positive_C": 67715
+    },
+    {
+      "source_contig": "pET21b-TK",
+      "positive_C": 678,
+      "true_positive_C": 632
+    },
+    {
+      "source_contig": "pET28a-dCTPase-hydroxylase",
+      "positive_C": 2916,
+      "true_positive_C": 2748
+    }
+  ]
+}

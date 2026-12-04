@@ -1,0 +1,5 @@
+# Prespecified recall replay, 20 November 2026
+
+Keep the published checkpoint and its raw 0.995 profile fixed. Keep all evaluation membership, the original random seed, optimizer, sampling, augmentation and 94-epoch duration. Diagnose the earliest non-identical update using identical in-memory input batches across fresh processes. Use training evidence alone to select the deterministic execution settings. If row ordering varies, canonicalize it and verify two complete independent fits against each other.
+
+For refits, evaluate the raw 0.995 cutoff and one independent operating-point procedure. Its sensitivity target is the released model's original calibration recall of 27,870 / 30,176 labeled positive cytosines. Select the largest native cutoff reaching that sensitivity using only the held-out calibration positives. Freeze this cutoff per model before scoring historical test outcomes. Report recall and false positives separately for the first refit and the repeatable fit, plus read-clustered uncertainty where available. Never select a seed, cutoff, or checkpoint by test recall. The named post-hoc negative read exclusion has no effect on the sensitivity target.

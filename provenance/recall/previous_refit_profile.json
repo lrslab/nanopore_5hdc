@@ -1,0 +1,17 @@
+{
+  "method": "match_release_calibration_recall_v1",
+  "reference_model_sha256": "c16509924513ea6e1c3e5e630c18eefb206cccc9ac19ecee04fea170ddaf1f5b",
+  "reference_threshold": 0.995,
+  "target_true_positives": 27870,
+  "positive_sites": 30176,
+  "positive_site_ids_sha256": "03f487e47755cb327e6936f0b974ef15aee4d1eec7e4e9f29bcc2e308f2f4f87",
+  "model_sha256": "4daaccc55e73fa244008221b671409de4db85c5f991cb53c57aec436ac07e812",
+  "threshold": 0.9835605621337891,
+  "partition": "calibration",
+  "test_used": false,
+  "positive_parents": 207,
+  "positive_calls_at_reference_threshold": 27107,
+  "positive_calls_at_threshold": 27870,
+  "tied_at_threshold": 1,
+  "score_device": "cuda"
+}

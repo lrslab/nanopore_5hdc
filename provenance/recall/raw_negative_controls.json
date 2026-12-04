@@ -1,0 +1,179 @@
+{
+  "partition": "test",
+  "raw_replayed_negative_barcodes": [
+    92
+  ],
+  "reads_checked_by_id_contig_and_count": 18662,
+  "covered_negative_C": 13447705,
+  "all_negative_C": 13631346,
+  "complete_negative_coverage_fraction": 0.9865280361895297,
+  "remaining_negative_barcodes": [
+    15,
+    16
+  ],
+  "release_threshold": 0.995,
+  "per_source": [
+    {
+      "refit": "previous",
+      "source": "NC_012971.2",
+      "reads": 18575,
+      "negative_C": 13397313,
+      "release_false_calls": 4891,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 3251,
+        "shared_with_release": 2544,
+        "added_to_release": 707,
+        "removed_from_release": 2347
+      },
+      "calibrated": {
+        "threshold": 0.9835605621337891,
+        "false_calls": 5082,
+        "shared_with_release": 3152,
+        "added_to_release": 1930,
+        "removed_from_release": 1739
+      }
+    },
+    {
+      "refit": "previous",
+      "source": "pET21b-TK",
+      "reads": 16,
+      "negative_C": 4475,
+      "release_false_calls": 0,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 0,
+        "shared_with_release": 0,
+        "added_to_release": 0,
+        "removed_from_release": 0
+      },
+      "calibrated": {
+        "threshold": 0.9835605621337891,
+        "false_calls": 0,
+        "shared_with_release": 0,
+        "added_to_release": 0,
+        "removed_from_release": 0
+      }
+    },
+    {
+      "refit": "previous",
+      "source": "pET28a-dCTPase-hydroxylase",
+      "reads": 71,
+      "negative_C": 45917,
+      "release_false_calls": 12,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 7,
+        "shared_with_release": 7,
+        "added_to_release": 0,
+        "removed_from_release": 5
+      },
+      "calibrated": {
+        "threshold": 0.9835605621337891,
+        "false_calls": 17,
+        "shared_with_release": 10,
+        "added_to_release": 7,
+        "removed_from_release": 2
+      }
+    },
+    {
+      "refit": "strict",
+      "source": "NC_012971.2",
+      "reads": 18575,
+      "negative_C": 13397313,
+      "release_false_calls": 4891,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 4489,
+        "shared_with_release": 2897,
+        "added_to_release": 1592,
+        "removed_from_release": 1994
+      },
+      "calibrated": {
+        "threshold": 0.993661642074585,
+        "false_calls": 4930,
+        "shared_with_release": 3024,
+        "added_to_release": 1906,
+        "removed_from_release": 1867
+      }
+    },
+    {
+      "refit": "strict",
+      "source": "pET21b-TK",
+      "reads": 16,
+      "negative_C": 4475,
+      "release_false_calls": 0,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 3,
+        "shared_with_release": 0,
+        "added_to_release": 3,
+        "removed_from_release": 0
+      },
+      "calibrated": {
+        "threshold": 0.993661642074585,
+        "false_calls": 3,
+        "shared_with_release": 0,
+        "added_to_release": 3,
+        "removed_from_release": 0
+      }
+    },
+    {
+      "refit": "strict",
+      "source": "pET28a-dCTPase-hydroxylase",
+      "reads": 71,
+      "negative_C": 45917,
+      "release_false_calls": 12,
+      "raw": {
+        "threshold": 0.995,
+        "false_calls": 9,
+        "shared_with_release": 8,
+        "added_to_release": 1,
+        "removed_from_release": 4
+      },
+      "calibrated": {
+        "threshold": 0.993661642074585,
+        "false_calls": 10,
+        "shared_with_release": 9,
+        "added_to_release": 1,
+        "removed_from_release": 3
+      }
+    }
+  ],
+  "totals": {
+    "previous": {
+      "release_false_calls": 4903,
+      "raw": {
+        "false_calls": 3258,
+        "shared_with_release": 2551,
+        "added_to_release": 707,
+        "removed_from_release": 2352,
+        "false_positive_rate": 0.0002422718225898025
+      },
+      "calibrated": {
+        "false_calls": 5099,
+        "shared_with_release": 3162,
+        "added_to_release": 1937,
+        "removed_from_release": 1741,
+        "false_positive_rate": 0.0003791725056431562
+      }
+    },
+    "strict": {
+      "release_false_calls": 4903,
+      "raw": {
+        "false_calls": 4501,
+        "shared_with_release": 2905,
+        "added_to_release": 1596,
+        "removed_from_release": 1998,
+        "false_positive_rate": 0.0003347039513433705
+      },
+      "calibrated": {
+        "false_calls": 4943,
+        "shared_with_release": 3033,
+        "added_to_release": 1910,
+        "removed_from_release": 1870,
+        "false_positive_rate": 0.00036757201321712513
+      }
+    }
+  }
+}

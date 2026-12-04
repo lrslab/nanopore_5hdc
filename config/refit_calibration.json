@@ -1,0 +1,6 @@
+{
+  "method": "match_release_calibration_recall_v1",
+  "reference_threshold": 0.995,
+  "target_true_positives": 27870,
+  "positive_sites": 30176
+}
