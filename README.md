@@ -79,7 +79,7 @@ python scripts/predict.py --bam moves.bam --pod5 reads/ --output calls.tsv
 
 ## Plot the model predictions
 
-The figure shows calls on individual reads, recall and precision on labeled test observations, the fraction of Cs called positive in each sample, and profiles along the plasmids. The source counts are included. Run the following from the repository directory on a CPU with Conda installed.
+The main figure shows where the model calls Cs positive at a score of 0.995 or higher. Panel **a** shows the positive fraction on each read, **b** pools all eligible C observations within each sample and DNA source, and **c** shows the positive fraction in 50-bp windows along pET28a and TK. To draw it from the included counts, run the following from the repository directory on a CPU with Conda installed.
 
 ```bash
 conda env create -f analysis/environment.yml
@@ -90,4 +90,4 @@ Rscript --vanilla analysis/plot_main.R runs/predictions
 
 Open `runs/predictions/model_predictions.pdf` or `runs/predictions/model_predictions.png`. The same directory holds the numerical tables. [Prediction figure PDF](analysis/reference/model_predictions.pdf) · [Panel definitions and data](analysis/README.md)
 
-![Model predictions per read and by sample, test recall and precision, and profiles along pET28a and TK.](analysis/reference/model_predictions.png)
+![Percentages of Cs called positive on individual reads, across samples and along the pET28a and TK plasmids.](analysis/reference/model_predictions.png)

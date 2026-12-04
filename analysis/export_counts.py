@@ -1,4 +1,4 @@
-"""Export model predictions and aggregate test outcomes from the original study archive."""
+"""Export the prediction figure inputs or labeled-test outcomes from the study archive."""
 
 import argparse
 import gzip
@@ -11,6 +11,8 @@ os.environ.setdefault("POLARS_MAX_THREADS", "4")
 import polars as pl
 
 ROOT = Path(__file__).resolve().parents[1]
+STUDY_RUN = "single_C_current_augmentation_20261110"
+MODEL_CUTOFF = json.loads((ROOT / "calibration.json").read_text())["threshold"]
 FAMILIES = {
     "NC_012971.2": "Genome",
     "pET21b-TK": "TK",
@@ -28,9 +30,7 @@ def write_counts(table, path):
 
 
 def export(study, out):
-    run = study / "single_C_current_augmentation_20261110"
-    summaries = run / "profiles/threshold0995/read_summary"
-    threshold = json.loads((ROOT / "calibration.json").read_text())["threshold"]
+    summaries = study / STUDY_RUN / "profiles/threshold0995/read_summary"
     exclude = json.loads((ROOT / "provenance/calibration_exclusion.json").read_text())[
         "excluded_read_id"
     ]
@@ -68,10 +68,28 @@ def export(study, out):
     counts = counts.sort("DNA", "sample", "barcode", "read_order").drop("read_id")
     write_counts(counts, out / "read_counts.tsv.gz")
 
-    test = pl.scan_parquet(run / "results/final_test/labeled_C_scores.parquet").select(
+    shared = pl.scan_parquet(
+        study / "biological_signal_figure_20261110/source_data/shared_plasmid_C.parquet"
+    ).select("read_id", "sample", "DNA", "target_pos0", "strand", "probability")
+    sites = (
+        shared.filter(pl.col("read_id") != exclude)
+        .group_by("sample", "DNA", "target_pos0", "strand")
+        .agg(
+            pl.len().alias("coverage"),
+            (pl.col("probability") >= MODEL_CUTOFF).sum().alias("calls"),
+        )
+        .sort("DNA", "sample", "target_pos0", "strand")
+        .collect()
+    )
+    write_counts(sites, out / "shared_plasmid_sites.tsv.gz")
+
+
+def export_test_outcomes(study, out):
+    path = study / STUDY_RUN / "results/final_test/labeled_C_scores.parquet"
+    test = pl.scan_parquet(path).select(
         pl.col("source_contig").replace_strict(FAMILIES).alias("DNA"),
         "label",
-        (pl.col("probability") >= threshold).alias("called"),
+        (pl.col("probability") >= MODEL_CUTOFF).alias("called"),
     )
     positive = pl.col("label") == 1
     negative = pl.col("label") == 0
@@ -89,25 +107,15 @@ def export(study, out):
     )
     outcomes.write_csv(out / "test_confusion_counts.tsv", separator="\t")
 
-    shared = pl.scan_parquet(
-        study / "biological_signal_figure_20261110/source_data/shared_plasmid_C.parquet"
-    ).select("read_id", "sample", "DNA", "target_pos0", "strand", "probability")
-    sites = (
-        shared.filter(pl.col("read_id") != exclude)
-        .group_by("sample", "DNA", "target_pos0", "strand")
-        .agg(
-            pl.len().alias("coverage"),
-            (pl.col("probability") >= threshold).sum().alias("calls"),
-        )
-        .sort("DNA", "sample", "target_pos0", "strand")
-        .collect()
-    )
-    write_counts(sites, out / "shared_plasmid_sites.tsv.gz")
-
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--study-root", type=Path, required=True)
+    parser.add_argument(
+        "--test-performance",
+        action="store_true",
+        help="Export the labeled-test outcome counts",
+    )
     parser.add_argument(
         "--output",
         type=Path,
@@ -121,7 +129,10 @@ def main():
     with tempfile.TemporaryDirectory(dir=args.output.parent) as tmp:
         dest = Path(tmp) / "counts"
         dest.mkdir()
-        export(args.study_root, dest)
+        if args.test_performance:
+            export_test_outcomes(args.study_root, dest)
+        else:
+            export(args.study_root, dest)
         dest.rename(args.output)
 
 

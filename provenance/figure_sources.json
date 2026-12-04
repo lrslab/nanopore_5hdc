@@ -4,15 +4,11 @@
   "score_cutoff": 0.995,
   "count_sources": {
     "read_counts.tsv.gz": "single_C_current_augmentation_20261110/profiles/threshold0995/read_summary/*_reads.parquet",
-    "test_confusion_counts.tsv": "single_C_current_augmentation_20261110/results/final_test/labeled_C_scores.parquet",
-    "shared_plasmid_sites.tsv.gz": "biological_signal_figure_20261110/source_data/shared_plasmid_C.parquet",
-    "test_read_bootstrap.tsv": "publication_threshold0995_exclusion_20261110/source_data/test_read_bootstrap.tsv"
+    "shared_plasmid_sites.tsv.gz": "biological_signal_figure_20261110/source_data/shared_plasmid_C.parquet"
   },
   "measurements": {
     "prediction_reads": 161579,
     "reads_with_at_least_50_eligible_C": 158359,
-    "test_TP": 71047,
-    "test_FP": 4934,
     "occupied_sample_plasmid_windows": 845
   }
 }

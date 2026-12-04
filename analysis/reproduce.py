@@ -1,4 +1,4 @@
-"""Recalculate read fractions, test performance, pooled calls and plasmid profiles."""
+"""Recalculate the prediction figure tables or the paper model's test performance."""
 
 import argparse
 import json
@@ -113,7 +113,6 @@ def reproduce(source, out):
         ],
     )
     n_eligible = read_fractions(reads, out)
-    overall = test_performance(source, out)
 
     eligible = pl.col("C") >= 50
     high = eligible & (4 * pl.col("model_C") >= pl.col("C"))
@@ -172,10 +171,6 @@ def reproduce(source, out):
         reads=reads.height,
         eligible_scatter_reads=n_eligible,
         occupied_plasmid_windows=profiles.height,
-        true_positives=overall["TP"],
-        false_positives=overall["FP"],
-        recall=overall["recall"],
-        precision=overall["precision"],
     )
 
 
@@ -183,10 +178,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=HERE / "source_counts")
     parser.add_argument(
+        "--test-performance",
+        action="store_true",
+        help="Produce the labeled-test performance table",
+    )
+    parser.add_argument(
         "--output",
         type=Path,
         required=True,
-        help="New directory for the prediction tables",
+        help="New directory for the output tables",
     )
     args = parser.parse_args()
     if args.output.exists():
@@ -195,7 +195,10 @@ def main():
     with tempfile.TemporaryDirectory(dir=args.output.parent) as tmp:
         dest = Path(tmp) / "tables"
         dest.mkdir()
-        result = reproduce(args.source, dest)
+        if args.test_performance:
+            result = test_performance(args.source, dest)
+        else:
+            result = reproduce(args.source, dest)
         dest.rename(args.output)
     print(json.dumps(result, indent=2))
 

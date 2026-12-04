@@ -2,7 +2,7 @@
 
 ## Recall on the study test reads
 
-The paper model called **71,047 of 75,270 labeled positive cytosines** and **4,934 of 13,631,346 designated negative cytosines**. This gives **94.39% recall** and **93.51% precision**, the overall values in the model prediction figure (panel b). The positive labels come from Dorado and the negatives from designated controls. The authors selected the paper model’s 0.995 threshold after examining both calibration and test results. [Label definitions](MODEL_CARD.md#study-labels) · [Results by DNA source](../provenance/evaluation_metrics.tsv)
+At a score cutoff of 0.995, the paper model called **71,047 of 75,270 labeled positive cytosines** and **4,934 of 13,631,346 designated negative cytosines**, giving **94.39% recall** and **93.51% precision**. The positive labels come from Dorado and the negatives from designated controls. The authors selected this cutoff after examining both calibration and test results. [Label definitions](MODEL_CARD.md#study-labels) · [Results by DNA source](../provenance/evaluation_metrics.tsv)
 
 | Model and cutoff | Positives called on calibration reads (of 30,176) | Positives called on test reads (of 75,270) | Test recall |
 | --- | ---: | ---: | ---: |
@@ -11,6 +11,16 @@ The paper model called **71,047 of 75,270 labeled positive cytosines** and **4,9
 | Retrained model at its calibrated cutoff of 0.993661642074585 | 27,870 | 71,095 | 94.45% |
 
 Training selects the retrained model’s cutoff on 207 reserved calibration reads. At that cutoff it called 1,282 test positives missed by the paper model and missed 1,234 that the paper model called. The net difference was 48 sites, or **0.064 percentage points** in recall. The paired 95% interval was −0.087 to +0.212 percentage points, obtained by resampling the 512 positive test reads. [Retrained model results](../provenance/recall/deterministic_refit_test.json) · [Calibration rule](../config/refit_calibration.json)
+
+### Reproduce the test performance table
+
+From the repository root, activate the analysis environment and run the following command. It calculates recall and precision overall and for each DNA source, and includes the archived 95% intervals. The study obtained the intervals from 1,000 bootstrap resamples of whole reads within barcode, DNA source and label strata. [Analysis environment](../analysis/README.md#generate-the-figure) · [Model outcome counts](../analysis/source_counts/test_confusion_counts.tsv) · [Interval endpoints](../analysis/reference/test_read_bootstrap.tsv)
+
+```bash
+python analysis/reproduce.py --test-performance --output runs/test-performance
+```
+
+The result is `runs/test-performance/test_performance.tsv`. To regenerate the outcome counts from the original study archive, run `python analysis/export_counts.py --test-performance --study-root "$STUDY_ROOT" --output runs/test-counts` and pass `--source runs/test-counts` to the command above.
 
 ## How the cutoff changes the calls
 
