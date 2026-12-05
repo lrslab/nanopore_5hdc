@@ -2,7 +2,9 @@
 
 ## Files included in the repository
 
-The model prediction figure uses the model call counts for individual reads and shared plasmid positions, aggregate test outcomes, and the archived confidence interval endpoints. Each read contributes its eligible C count and the number of model-positive calls. The model score distribution in the README uses a histogram of the model’s test scores grouped by study label. [Prediction data and figure](../analysis/README.md)
+For the main figure, `read_counts.tsv.gz` gives the number of eligible cytosines (Cs) and positive model calls on each read. Panel **a** shows the fraction called positive on reads with at least 50 eligible Cs. Panel **b** pools counts from all reads by sample and DNA source. Panel **c** uses `shared_plasmid_sites.tsv.gz` to calculate the positive fraction in each covered 50-bp window along the plasmids. [Prediction data and figure](../analysis/README.md)
+
+The test performance table reports recall and precision from the labeled test counts, together with their archived 95% confidence intervals. The score distribution in the README uses a histogram of the model’s test scores grouped by study label. [Test performance and score distribution](VALIDATION.md)
 
 Both trained models and the signal normalization table are included. The prediction example generates its own POD5 signal file and matching BAM. To analyze new reads, supply the same two file types from your sequencing run. [Prediction example](PREDICTION.md)
 
